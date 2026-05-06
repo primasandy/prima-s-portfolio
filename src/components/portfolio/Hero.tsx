@@ -31,7 +31,7 @@ const Hero = () => {
               href="#projects"
               className="group inline-flex items-center gap-2 px-6 py-3 rounded-full bg-gradient-maroon text-primary-foreground font-medium shadow-elegant hover:scale-[1.02] transition-smooth"
             >
-              View Portfolio
+              Hit Me Up
               <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-smooth" />
             </a>
             <a
@@ -74,7 +74,7 @@ const Hero = () => {
             {/* Floating badges */}
             <div className="absolute -left-4 top-12 bg-card rounded-2xl shadow-card px-4 py-3 hidden sm:block">
               <div className="text-xs text-muted-foreground">Specialty</div>
-              <div className="font-semibold text-sm">IoT + Backend</div>
+              <div className="font-semibold text-sm">Retail + IT</div>
             </div>
             <div className="absolute -right-4 bottom-16 bg-card rounded-2xl shadow-card px-4 py-3 hidden sm:block">
               <div className="text-xs text-muted-foreground">Based in</div>
