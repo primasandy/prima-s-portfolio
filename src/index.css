@@ -69,7 +69,22 @@
     @apply bg-background text-foreground;
     font-family: 'Inter', system-ui, sans-serif;
     font-feature-settings: "ss01", "cv01";
+    position: relative;
   }
+
+  /* Batik-inspired overlay motif */
+  body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 0;
+    opacity: 0.06;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160' viewBox='0 0 160 160'><g fill='none' stroke='%23800020' stroke-width='1.2'><circle cx='80' cy='80' r='34'/><circle cx='80' cy='80' r='22'/><circle cx='80' cy='80' r='10'/><path d='M80 12c14 18 14 38 0 56-14-18-14-38 0-56zM80 148c-14-18-14-38 0-56 14 18 14 38 0 56zM12 80c18-14 38-14 56 0-18 14-38 14-56 0zM148 80c-18 14-38 14-56 0 18-14 38-14 56 0z'/><circle cx='80' cy='12' r='2.5' fill='%23800020'/><circle cx='80' cy='148' r='2.5' fill='%23800020'/><circle cx='12' cy='80' r='2.5' fill='%23800020'/><circle cx='148' cy='80' r='2.5' fill='%23800020'/><path d='M28 28c10 6 16 14 18 24M132 28c-10 6-16 14-18 24M28 132c10-6 16-14 18-24M132 132c-10-6-16-14-18-24'/></g></svg>");
+    background-size: 240px 240px;
+  }
+
+  main, header { position: relative; z-index: 1; }
 
   h1, h2, h3, h4 {
     font-family: 'Playfair Display', Georgia, serif;
