@@ -1,0 +1,89 @@
+import { ArrowRight, Mail } from "lucide-react";
+import portrait from "@/assets/prima-portrait.png";
+
+const Hero = () => {
+  return (
+    <section id="home" className="relative pt-28 pb-20 md:pt-36 md:pb-28 overflow-hidden">
+      {/* Decorative gradient blobs */}
+      <div className="absolute -top-32 -right-32 w-[500px] h-[500px] rounded-full bg-primary/10 blur-3xl" />
+      <div className="absolute -bottom-32 -left-32 w-[400px] h-[400px] rounded-full bg-accent/40 blur-3xl" />
+
+      <div className="container relative grid md:grid-cols-2 gap-12 items-center">
+        <div className="order-2 md:order-1 animate-fade-up">
+          <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-accent text-accent-foreground text-xs font-medium tracking-wider uppercase">
+            <span className="w-1.5 h-1.5 rounded-full bg-primary animate-pulse" />
+            Available for opportunities
+          </span>
+          <h1 className="mt-6 text-4xl md:text-6xl font-bold leading-[1.05]">
+            Hi, I'm <span className="text-gradient-maroon">Prima Primudya Sandy</span>
+          </h1>
+          <p className="mt-5 text-base md:text-lg font-medium text-foreground/80">
+            Tech Enthusiast · IoT Developer · IT Support · Backend Developer
+          </p>
+          <p className="mt-4 text-muted-foreground leading-relaxed max-w-xl">
+            Passionate in building IoT systems, solving technical problems, and
+            delivering impactful digital solutions.
+          </p>
+
+          <div className="mt-8 flex flex-wrap gap-4">
+            <a
+              href="#projects"
+              className="group inline-flex items-center gap-2 px-6 py-3 rounded-full bg-gradient-maroon text-primary-foreground font-medium shadow-elegant hover:scale-[1.02] transition-smooth"
+            >
+              View Portfolio
+              <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-smooth" />
+            </a>
+            <a
+              href="#contact"
+              className="inline-flex items-center gap-2 px-6 py-3 rounded-full border border-border bg-card text-foreground font-medium hover:border-primary hover:text-primary transition-smooth"
+            >
+              <Mail className="w-4 h-4" />
+              Contact Me
+            </a>
+          </div>
+
+          <div className="mt-10 flex gap-8 text-sm">
+            <div>
+              <div className="text-2xl font-display font-bold text-primary">5+</div>
+              <div className="text-muted-foreground">Years experience</div>
+            </div>
+            <div className="border-l border-border pl-8">
+              <div className="text-2xl font-display font-bold text-primary">7</div>
+              <div className="text-muted-foreground">Companies</div>
+            </div>
+            <div className="border-l border-border pl-8">
+              <div className="text-2xl font-display font-bold text-primary">2</div>
+              <div className="text-muted-foreground">Cisco certs</div>
+            </div>
+          </div>
+        </div>
+
+        <div className="order-1 md:order-2 relative animate-fade-in">
+          <div className="relative mx-auto max-w-sm md:max-w-md">
+            <div className="absolute inset-0 -z-10 bg-gradient-maroon rounded-[2.5rem] rotate-3 opacity-90" />
+            <div className="absolute inset-0 -z-10 bg-accent rounded-[2.5rem] -rotate-3" />
+            <div className="relative bg-gradient-soft rounded-[2.5rem] overflow-hidden shadow-portrait">
+              <img
+                src={portrait}
+                alt="Portrait of Prima Primudya Sandy"
+                className="w-full h-auto object-cover animate-float"
+                loading="eager"
+              />
+            </div>
+            {/* Floating badges */}
+            <div className="absolute -left-4 top-12 bg-card rounded-2xl shadow-card px-4 py-3 hidden sm:block">
+              <div className="text-xs text-muted-foreground">Specialty</div>
+              <div className="font-semibold text-sm">IoT + Backend</div>
+            </div>
+            <div className="absolute -right-4 bottom-16 bg-card rounded-2xl shadow-card px-4 py-3 hidden sm:block">
+              <div className="text-xs text-muted-foreground">Based in</div>
+              <div className="font-semibold text-sm">Yogyakarta, ID</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+};
+
+export default Hero;

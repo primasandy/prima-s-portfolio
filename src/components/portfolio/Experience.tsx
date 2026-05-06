@@ -1,0 +1,111 @@
+import { Briefcase, Code, Headphones, Wrench, ShoppingBag } from "lucide-react";
+import Section from "./Section";
+
+const items = [
+  {
+    icon: ShoppingBag,
+    role: "Retail Assistant",
+    company: "PT Eigerindo Multi Produk Industri",
+    period: "Feb 2025 — Feb 2026",
+    points: [
+      "Delivered professional customer service to maintain loyalty.",
+      "Operated ERP/POS systems and managed daily sales reporting.",
+      "Handled stock opname and cashier financial closing.",
+    ],
+  },
+  {
+    icon: Headphones,
+    role: "IT Support & Deal Maker",
+    company: "CoverSuper Indonesia",
+    period: "Feb 2024 — Jan 2025",
+    points: [
+      "Negotiated and closed strategic partnerships to grow sales.",
+      "Resolved hardware, software and internal network issues.",
+      "Installed, maintained and supported company IT systems.",
+    ],
+  },
+  {
+    icon: Code,
+    role: "Backend Developer",
+    company: "Zapplerepair Jakarta",
+    period: "Mar 2022 — Nov 2023",
+    points: [
+      "Built internal systems with PHP (Symfony) and MySQL.",
+      "Designed and integrated RESTful APIs across modules.",
+      "Configured and deployed services on AWS for stable performance.",
+    ],
+  },
+  {
+    icon: Briefcase,
+    role: "Head Office",
+    company: "Laptop Bagus Jombang",
+    period: "Sep 2021 — Jan 2023",
+    points: [
+      "Led team operations to hit sales and service targets.",
+      "Managed inventory, finance and vendor coordination.",
+      "Trained staff in troubleshooting and customer service.",
+    ],
+  },
+  {
+    icon: Wrench,
+    role: "Computer Technician",
+    company: "Laptop Bagus Jombang",
+    period: "Jan 2021 — Jan 2022",
+    points: [
+      "Handled hardware & software troubleshooting — up to 15 units/week.",
+      "Communicated directly with customers for diagnosis & solutions.",
+      "Supported marketing with accurate product specifications.",
+    ],
+  },
+];
+
+const Experience = () => (
+  <Section
+    id="experience"
+    eyebrow="Experience"
+    title={<>A track record across <span className="text-gradient-maroon">tech & service</span>.</>}
+    className="bg-gradient-soft"
+  >
+    <div className="relative">
+      <div className="absolute left-5 md:left-1/2 top-0 bottom-0 w-px bg-border md:-translate-x-1/2" />
+      <div className="space-y-10">
+        {items.map((item, i) => {
+          const Icon = item.icon;
+          const left = i % 2 === 0;
+          return (
+            <div
+              key={i}
+              className={`relative md:grid md:grid-cols-2 md:gap-12 items-center ${
+                left ? "" : "md:[&>*:first-child]:order-2"
+              }`}
+            >
+              <div className={`pl-14 md:pl-0 ${left ? "md:text-right md:pr-12" : "md:pl-12"}`}>
+                <div className="inline-block p-6 rounded-2xl bg-card border border-border shadow-card hover:shadow-elegant hover:-translate-y-1 transition-smooth text-left">
+                  <div className="text-xs font-medium text-primary tracking-wider uppercase">
+                    {item.period}
+                  </div>
+                  <h3 className="mt-2 font-display text-xl font-semibold">{item.role}</h3>
+                  <p className="text-sm text-muted-foreground">{item.company}</p>
+                  <ul className="mt-4 space-y-1.5 text-sm text-foreground/80">
+                    {item.points.map((p) => (
+                      <li key={p} className="flex gap-2">
+                        <span className="text-primary mt-1.5 w-1 h-1 rounded-full bg-primary shrink-0" />
+                        {p}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              </div>
+              <div className="hidden md:block" />
+              <div className="absolute left-0 md:left-1/2 top-6 md:top-1/2 md:-translate-y-1/2 md:-translate-x-1/2 w-10 h-10 rounded-full bg-gradient-maroon text-primary-foreground flex items-center justify-center shadow-elegant">
+                <Icon className="w-4 h-4" />
+              </div>
+            </div>
+          );
+        })}
+      </div>
+    </div>
+  </Section>
+);
+
+export default Experience;
