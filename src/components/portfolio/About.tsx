@@ -13,8 +13,8 @@ const About = () => (
   <Section
     id="about"
     eyebrow="About Me"
-    title={<>A builder with a <span className="text-gradient-maroon">curious mind</span>.</>}
-    description="Computer Engineering graduate from Universitas Amikom Yogyakarta with hands-on experience across IoT, backend systems, IT support and customer-facing roles. I enjoy turning ideas into reliable, real-world systems."
+    title={<>Retail professional with a <span className="text-gradient-maroon">technical edge</span>.</>}
+    description="5+ years in retail and customer-facing roles — handling ERP/POS, sales, stock opname and team coordination — combined with a Computer Engineering degree from Universitas Amikom Yogyakarta and hands-on experience in IT support, web and IoT development. I adapt fast, learn faster, and enjoy collaborating across teams."
   >
     <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
       {traits.map(({ icon: Icon, label, desc }) => (
