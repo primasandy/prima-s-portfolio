@@ -28,18 +28,18 @@ const Hero = () => {
 
           <div className="mt-8 flex flex-wrap gap-4">
             <a
-              href="#projects"
+              href="#contact"
               className="group inline-flex items-center gap-2 px-6 py-3 rounded-full bg-gradient-maroon text-primary-foreground font-medium shadow-elegant hover:scale-[1.02] transition-smooth"
             >
               Hit Me Up
               <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-smooth" />
             </a>
             <a
-              href="#contact"
+              href="#projects"
               className="inline-flex items-center gap-2 px-6 py-3 rounded-full border border-border bg-card text-foreground font-medium hover:border-primary hover:text-primary transition-smooth"
             >
               <Mail className="w-4 h-4" />
-              Contact Me
+              View Portfolio
             </a>
           </div>
 
