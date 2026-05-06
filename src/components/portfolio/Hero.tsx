@@ -18,11 +18,12 @@ const Hero = () => {
             Hi, I'm <span className="text-gradient-maroon">Prima Primudya Sandy</span>
           </h1>
           <p className="mt-5 text-base md:text-lg font-medium text-foreground/80">
-            Tech Enthusiast · IoT Developer · IT Support · Backend Developer
+            Retail Professional · Customer Experience · IT & Web Developer
           </p>
           <p className="mt-4 text-muted-foreground leading-relaxed max-w-xl">
-            Passionate in building IoT systems, solving technical problems, and
-            delivering impactful digital solutions.
+            5+ years delivering excellent customer service, ERP/POS operations
+            and team performance in retail — backed by a strong technical
+            background in IT support, web and IoT development.
           </p>
 
           <div className="mt-8 flex flex-wrap gap-4">
