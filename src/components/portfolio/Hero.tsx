@@ -1,4 +1,4 @@
-import { ArrowRight, Mail } from "lucide-react";
+import { ArrowRight, Mail, Download } from "lucide-react";
 import portrait from "@/assets/prima-portrait.png";
 
 const Hero = () => {
@@ -40,6 +40,14 @@ const Hero = () => {
             >
               <Mail className="w-4 h-4" />
               View Portfolio
+            </a>
+            <a
+              href="/Prima-Primudya-Sandy-CV.pdf"
+              download
+              className="inline-flex items-center gap-2 px-6 py-3 rounded-full border border-primary/30 bg-primary/5 text-primary font-medium hover:bg-primary hover:text-primary-foreground transition-smooth"
+            >
+              <Download className="w-4 h-4" />
+              Download CV
             </a>
           </div>
 

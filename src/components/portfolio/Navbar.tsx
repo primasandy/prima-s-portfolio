@@ -40,13 +40,22 @@ const Navbar = () => {
             </li>
           ))}
         </ul>
-        <a
-          href="#contact"
-          className="hidden md:inline-flex items-center px-4 py-2 rounded-full bg-primary text-primary-foreground text-sm font-medium hover:bg-primary-glow transition-smooth"
-          style={{ backgroundColor: "hsl(var(--primary))" }}
-        >
-          Hit Me Up
-        </a>
+        <div className="hidden md:flex items-center gap-3">
+          <a
+            href="/Prima-Primudya-Sandy-CV.pdf"
+            download
+            className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full border border-primary/30 text-primary text-sm font-medium hover:bg-primary/10 transition-smooth"
+          >
+            ↓ CV
+          </a>
+          <a
+            href="#contact"
+            className="inline-flex items-center px-4 py-2 rounded-full bg-primary text-primary-foreground text-sm font-medium hover:bg-primary-glow transition-smooth"
+            style={{ backgroundColor: "hsl(var(--primary))" }}
+          >
+            Hit Me Up
+          </a>
+        </div>
       </nav>
     </header>
   );
