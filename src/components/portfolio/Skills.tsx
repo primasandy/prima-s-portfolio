@@ -1,20 +1,21 @@
-import { Cpu, Database, Network, Megaphone, HeartHandshake, Lightbulb } from "lucide-react";
+import { HeartHandshake, ShoppingBag, Megaphone, Network, Code2, Cpu, Languages, Sparkles } from "lucide-react";
 import Section from "./Section";
 
 const skills = [
-  { icon: Cpu, title: "IoT Development", tags: ["ESP32", "MQTT", "Node-RED", "Sensors"] },
-  { icon: Database, title: "Backend Development", tags: ["PHP", "Symfony", "MySQL", "REST API"] },
+  { icon: HeartHandshake, title: "Customer Service & Sales", tags: ["Negotiation", "Loyalty", "Up-selling", "Conflict Resolution"] },
+  { icon: ShoppingBag, title: "Retail Operations", tags: ["ERP / POS", "Stock Opname", "Cashier Closing", "Daily Reporting"] },
+  { icon: Megaphone, title: "Communication & Teamwork", tags: ["Active Listening", "Cross-team", "Training Staff"] },
   { icon: Network, title: "IT Support & Networking", tags: ["CCNA", "Hardware", "Troubleshooting"] },
-  { icon: Megaphone, title: "Digital Marketing", tags: ["Content", "Campaigns", "Analytics"] },
-  { icon: HeartHandshake, title: "Customer Service", tags: ["Negotiation", "ERP/POS", "Retail"] },
-  { icon: Lightbulb, title: "Problem Solving", tags: ["Analytical", "Diagnosis", "Process"] },
+  { icon: Code2, title: "Web & Backend Development", tags: ["PHP", "Symfony", "MySQL", "REST API", "React"] },
+  { icon: Cpu, title: "IoT Development", tags: ["ESP32", "MQTT", "Node-RED", "Sensors"] },
 ];
 
 const Skills = () => (
   <Section
     id="skills"
     eyebrow="Skills"
-    title={<>Tools and abilities I bring to <span className="text-gradient-maroon">the table</span>.</>}
+    title={<>Strengths I bring to <span className="text-gradient-maroon">your team</span>.</>}
+    description="A blend of front-line retail expertise and solid technical skills — useful whether you need someone behind the counter or behind the keyboard."
   >
     <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
       {skills.map(({ icon: Icon, title, tags }) => (
@@ -37,6 +38,52 @@ const Skills = () => (
           </div>
         </div>
       ))}
+    </div>
+
+    {/* Languages + Highlights */}
+    <div className="mt-12 grid md:grid-cols-2 gap-5">
+      <div className="p-6 rounded-2xl bg-card border border-border">
+        <div className="flex items-center gap-3">
+          <Languages className="w-6 h-6 text-primary" />
+          <h3 className="font-display text-lg font-semibold">Languages</h3>
+        </div>
+        <ul className="mt-5 space-y-4 text-sm">
+          {[
+            { lang: "Bahasa Indonesia", level: "Native / Fluent", value: 100 },
+            { lang: "English", level: "Intermediate (Working Proficiency)", value: 65 },
+          ].map((l) => (
+            <li key={l.lang}>
+              <div className="flex justify-between mb-1.5">
+                <span className="font-medium">{l.lang}</span>
+                <span className="text-muted-foreground text-xs">{l.level}</span>
+              </div>
+              <div className="h-1.5 rounded-full bg-secondary overflow-hidden">
+                <div className="h-full bg-gradient-maroon rounded-full" style={{ width: `${l.value}%` }} />
+              </div>
+            </li>
+          ))}
+        </ul>
+      </div>
+
+      <div className="p-6 rounded-2xl bg-card border border-border">
+        <div className="flex items-center gap-3">
+          <Sparkles className="w-6 h-6 text-primary" />
+          <h3 className="font-display text-lg font-semibold">What sets me apart</h3>
+        </div>
+        <ul className="mt-5 space-y-3 text-sm text-foreground/80">
+          {[
+            "Bridges retail floor & IT — rare combo that helps teams talk to each other.",
+            "Calm under pressure — trained handling complaints, queues and tight closings.",
+            "Self-taught builder — shipped 4+ live web apps outside of work.",
+            "Quick onboarding — comfortable adapting to new SOPs, tools and stacks.",
+          ].map((t) => (
+            <li key={t} className="flex gap-2">
+              <span className="mt-1.5 w-1.5 h-1.5 rounded-full bg-primary shrink-0" />
+              {t}
+            </li>
+          ))}
+        </ul>
+      </div>
     </div>
   </Section>
 );

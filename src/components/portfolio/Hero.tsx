@@ -18,27 +18,28 @@ const Hero = () => {
             Hi, I'm <span className="text-gradient-maroon">Prima Primudya Sandy</span>
           </h1>
           <p className="mt-5 text-base md:text-lg font-medium text-foreground/80">
-            Tech Enthusiast · IoT Developer · IT Support · Backend Developer
+            Retail Professional · Customer Experience · IT & Web Developer
           </p>
           <p className="mt-4 text-muted-foreground leading-relaxed max-w-xl">
-            Passionate in building IoT systems, solving technical problems, and
-            delivering impactful digital solutions.
+            5+ years delivering excellent customer service, ERP/POS operations
+            and team performance in retail — backed by a strong technical
+            background in IT support, web and IoT development.
           </p>
 
           <div className="mt-8 flex flex-wrap gap-4">
             <a
-              href="#projects"
+              href="#contact"
               className="group inline-flex items-center gap-2 px-6 py-3 rounded-full bg-gradient-maroon text-primary-foreground font-medium shadow-elegant hover:scale-[1.02] transition-smooth"
             >
-              View Portfolio
+              Hit Me Up
               <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-smooth" />
             </a>
             <a
-              href="#contact"
+              href="#projects"
               className="inline-flex items-center gap-2 px-6 py-3 rounded-full border border-border bg-card text-foreground font-medium hover:border-primary hover:text-primary transition-smooth"
             >
               <Mail className="w-4 h-4" />
-              Contact Me
+              View Portfolio
             </a>
           </div>
 
@@ -73,7 +74,7 @@ const Hero = () => {
             {/* Floating badges */}
             <div className="absolute -left-4 top-12 bg-card rounded-2xl shadow-card px-4 py-3 hidden sm:block">
               <div className="text-xs text-muted-foreground">Specialty</div>
-              <div className="font-semibold text-sm">IoT + Backend</div>
+              <div className="font-semibold text-sm">Retail + IT</div>
             </div>
             <div className="absolute -right-4 bottom-16 bg-card rounded-2xl shadow-card px-4 py-3 hidden sm:block">
               <div className="text-xs text-muted-foreground">Based in</div>

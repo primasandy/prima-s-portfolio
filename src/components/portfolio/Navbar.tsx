@@ -45,7 +45,7 @@ const Navbar = () => {
           className="hidden md:inline-flex items-center px-4 py-2 rounded-full bg-primary text-primary-foreground text-sm font-medium hover:bg-primary-glow transition-smooth"
           style={{ backgroundColor: "hsl(var(--primary))" }}
         >
-          Hire Me
+          Hit Me Up
         </a>
       </nav>
     </header>
