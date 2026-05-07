@@ -42,7 +42,7 @@ const Hero = () => {
             background in IT support, web and IoT development.
           </p>
 
-          <div className="mt-8 flex flex-wrap gap-4">
+          <div className="mt-8 flex flex-wrap gap-4 pdf-hide">
             <a
               href="#contact"
               className="group inline-flex items-center gap-2 px-6 py-3 rounded-full bg-gradient-maroon text-primary-foreground font-medium shadow-elegant hover:scale-[1.02] transition-smooth"
@@ -74,7 +74,7 @@ const Hero = () => {
               {exporting ? "Exporting..." : "Export Portfolio PDF"}
             </button>
           </div>
-          <p className="mt-3 text-xs text-muted-foreground max-w-xl">
+          <p className="mt-3 text-xs text-muted-foreground max-w-xl pdf-hide">
             Need a slide-style portfolio? Click <span className="font-semibold text-foreground">Export Portfolio PDF</span> — generates a clean, presentation-ready file (PPT-like layout) you can share with HR.
           </p>
 
