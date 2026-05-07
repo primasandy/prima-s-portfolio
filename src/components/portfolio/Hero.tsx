@@ -74,7 +74,7 @@ const Hero = () => {
               {exporting ? "Exporting..." : "Export Portfolio PDF"}
             </button>
           </div>
-          <p className="mt-3 text-xs text-muted-foreground max-w-xl">
+          <p className="mt-3 text-xs text-muted-foreground max-w-xl pdf-hide">
             Need a slide-style portfolio? Click <span className="font-semibold text-foreground">Export Portfolio PDF</span> — generates a clean, presentation-ready file (PPT-like layout) you can share with HR.
           </p>
 
