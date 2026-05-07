@@ -86,16 +86,6 @@
 
   main, header { position: relative; z-index: 1; }
 
-  /* PDF export mode — hide interactive UI so the snapshot looks like a clean slide */
-  body.pdf-exporting header,
-  body.pdf-exporting .pdf-hide,
-  body.pdf-exporting [data-pdf-hide] {
-    display: none !important;
-  }
-  body.pdf-exporting #home { padding-top: 2rem !important; }
-  body.pdf-exporting::before { opacity: 0.04 !important; }
-  body.pdf-exporting * { animation: none !important; transition: none !important; }
-
   h1, h2, h3, h4 {
     font-family: 'Playfair Display', Georgia, serif;
     letter-spacing: -0.02em;
