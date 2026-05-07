@@ -42,7 +42,7 @@ const Hero = () => {
             background in IT support, web and IoT development.
           </p>
 
-          <div className="mt-8 flex flex-wrap gap-4">
+          <div className="mt-8 flex flex-wrap gap-4 pdf-hide">
             <a
               href="#contact"
               className="group inline-flex items-center gap-2 px-6 py-3 rounded-full bg-gradient-maroon text-primary-foreground font-medium shadow-elegant hover:scale-[1.02] transition-smooth"
