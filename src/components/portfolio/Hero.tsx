@@ -1,23 +1,7 @@
-import { ArrowRight, Mail, Download, FileText } from "lucide-react";
-import { useState } from "react";
+import { ArrowRight, Mail, Download } from "lucide-react";
 import portrait from "@/assets/prima-portrait.png";
-import { exportPortfolioPdf } from "@/lib/exportPortfolioPdf";
-import { toast } from "@/hooks/use-toast";
 
 const Hero = () => {
-  const [exporting, setExporting] = useState(false);
-  const handleExport = async () => {
-    try {
-      setExporting(true);
-      toast({ title: "Generating portfolio PDF...", description: "Slide-style export in progress." });
-      await exportPortfolioPdf();
-      toast({ title: "Portfolio PDF ready", description: "Your slide-style portfolio has been downloaded." });
-    } catch (e) {
-      toast({ title: "Export failed", description: "Please try again.", variant: "destructive" });
-    } finally {
-      setExporting(false);
-    }
-  };
   return (
     <section id="home" className="relative pt-28 pb-20 md:pt-36 md:pb-28 overflow-hidden">
       {/* Decorative gradient blobs */}
@@ -65,18 +49,7 @@ const Hero = () => {
               <Download className="w-4 h-4" />
               Download CV
             </a>
-            <button
-              onClick={handleExport}
-              disabled={exporting}
-              className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-foreground text-background font-medium hover:opacity-90 transition-smooth disabled:opacity-60"
-            >
-              <FileText className="w-4 h-4" />
-              {exporting ? "Exporting..." : "Export Portfolio PDF"}
-            </button>
           </div>
-          <p className="mt-3 text-xs text-muted-foreground max-w-xl">
-            Need a slide-style portfolio? Click <span className="font-semibold text-foreground">Export Portfolio PDF</span> — generates a clean, presentation-ready file (PPT-like layout) you can share with HR.
-          </p>
 
           <div className="mt-10 flex gap-8 text-sm">
             <div>

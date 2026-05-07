@@ -1,6 +1,4 @@
 import { useEffect, useState } from "react";
-import { exportPortfolioPdf } from "@/lib/exportPortfolioPdf";
-import { toast } from "@/hooks/use-toast";
 
 const links = [
   { href: "#about", label: "About" },
@@ -43,19 +41,6 @@ const Navbar = () => {
           ))}
         </ul>
         <div className="hidden md:flex items-center gap-3">
-          <button
-            onClick={async () => {
-              try {
-                toast({ title: "Generating slide PDF...", description: "Preparing your portfolio." });
-                await exportPortfolioPdf();
-              } catch {
-                toast({ title: "Export failed", variant: "destructive" });
-              }
-            }}
-            className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full border border-primary/30 text-primary text-sm font-medium hover:bg-primary/10 transition-smooth"
-          >
-            ⤓ Portfolio PDF
-          </button>
           <a
             href="/Prima-Primudya-Sandy-CV.pdf"
             download
