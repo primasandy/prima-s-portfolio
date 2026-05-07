@@ -1,16 +1,16 @@
 import { Mail, Phone, Github, Linkedin, Instagram, MapPin } from "lucide-react";
 
 const Contact = () => (
-  <section id="contact" className="py-20 md:py-28">
+  <section id="contact" className="py-16 sm:py-20 md:py-28">
     <div className="container">
-      <div className="relative overflow-hidden rounded-[2rem] bg-gradient-maroon text-primary-foreground p-10 md:p-16 shadow-elegant">
+      <div className="relative overflow-hidden rounded-[1.5rem] sm:rounded-[2rem] bg-gradient-maroon text-primary-foreground p-6 sm:p-10 md:p-16 shadow-elegant">
         <div className="absolute -top-24 -right-24 w-96 h-96 rounded-full bg-primary-foreground/10 blur-3xl" />
-        <div className="relative grid md:grid-cols-2 gap-12 items-center">
+        <div className="relative grid md:grid-cols-2 gap-10 md:gap-12 items-center">
           <div>
             <span className="text-xs font-semibold tracking-[0.2em] uppercase opacity-80">
               Let's Connect
             </span>
-            <h2 className="mt-3 text-3xl md:text-5xl font-bold leading-tight">
+            <h2 className="mt-3 text-2xl sm:text-3xl md:text-5xl font-bold leading-tight">
               Have a project or role in mind?
             </h2>
             <p className="mt-4 opacity-85 leading-relaxed max-w-md">
