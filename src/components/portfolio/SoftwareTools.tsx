@@ -38,7 +38,7 @@ const categories: Category[] = [
       { name: "PyCharm", src: i8("pycharm"), level: 75 },
       { name: "GitHub", src: i8("github"), level: 88 },
       { name: "Git", src: i8("git"), level: 85 },
-      { name: "Postman", src: i8("postman"), level: 80 },
+      { name: "Postman", src: "https://voyager.postman.com/logo/postman-logo-icon-orange.svg", fallback: i8("postman"), level: 80 },
       { name: "XAMPP", src: i8("xampp"), level: 85 },
     ],
   },
