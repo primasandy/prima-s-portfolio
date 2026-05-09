@@ -16,6 +16,7 @@ const Index = () => {
       <About />
       <Experience />
       <Skills />
+      <SoftwareTools />
       <Projects />
       <Education />
       <Contact />
