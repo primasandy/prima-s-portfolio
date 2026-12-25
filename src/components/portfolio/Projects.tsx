@@ -6,8 +6,9 @@ const projects = [
     icon: Megaphone,
     tag: "Digital Marketing · Paid Ads",
     title: "Digital Advertising Campaigns",
-    desc: "Campaign planning and management across Meta Ads, Instagram Ads and Google Ads — from audience research and creative preparation to budget control, optimisation and performance reporting.",
-    stack: ["Meta Ads", "Instagram Ads", "Google Ads", "Audience Targeting"],
+    desc: "Managed Meta Ads campaigns for Glamping Balebungah, from audience and campaign planning to budget control, optimisation and performance reporting. The exported campaign data records 368 messaging conversations across 12 messaging campaigns, with Rp1.52M total spend. Best cost per conversation: Rp2,457 (V11); highest conversations in one campaign: 71 (V9).",
+    metrics: ["368 conversations", "12 messaging campaigns", "Rp1.52M ad spend", "Rp2,457 best cost / conversation"],
+    stack: ["Meta Ads", "Instagram Ads", "Lead Generation", "Campaign Optimisation"],
   },
   {
     icon: ShoppingBag,
@@ -66,7 +67,7 @@ const Projects = () => (
     className="bg-gradient-soft"
   >
     <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-      {projects.map(({ icon: Icon, tag, title, desc, stack, href }) => {
+      {projects.map(({ icon: Icon, tag, title, desc, stack, href, metrics }) => {
         const Wrap: any = href ? "a" : "article";
         const props = href ? { href, target: "_blank", rel: "noreferrer" } : {};
         return (
@@ -86,6 +87,15 @@ const Projects = () => (
             </span>
             <h3 className="mt-2 font-display text-xl font-semibold">{title}</h3>
             <p className="mt-2 text-sm text-muted-foreground leading-relaxed flex-1">{desc}</p>
+            {metrics && (
+              <div className="mt-4 grid grid-cols-2 gap-2">
+                {metrics.map((metric) => (
+                  <span key={metric} className="rounded-xl bg-accent/70 px-3 py-2 text-xs font-semibold text-accent-foreground">
+                    {metric}
+                  </span>
+                ))}
+              </div>
+            )}
             <div className="mt-5 flex flex-wrap gap-2">
               {stack.map((s) => (
                 <span key={s} className="px-2.5 py-1 rounded-md bg-accent text-accent-foreground text-xs font-medium">
