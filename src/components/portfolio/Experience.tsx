@@ -1,7 +1,20 @@
-import { Briefcase, Code, Headphones, Wrench, ShoppingBag } from "lucide-react";
+import { Briefcase, Code, Headphones, Wrench, ShoppingBag, Megaphone } from "lucide-react";
 import Section from "./Section";
 
 const items = [
+  {
+    icon: Megaphone,
+    role: "Freelance Digital Ads Specialist",
+    company: "Independent · Freelance",
+    period: "1 year experience",
+    points: [
+      "Plan and manage paid campaigns to introduce products, services, and tourism destinations to relevant audiences.",
+      "Set campaign objectives, audience segments, locations, age ranges, interests, placements, and budgets across Meta Ads (Facebook & Instagram) and Google Ads.",
+      "Prepare ad creatives, promotional content, and copy in line with campaign goals and target audiences.",
+      "Monitor reach, impressions, clicks, CTR, messages, and cost per result; use campaign insights to refine targeting and budget allocation.",
+      "Coordinate the campaign workflow from briefing and content preparation to launch, monitoring, and performance reporting.",
+    ],
+  },
   {
     icon: ShoppingBag,
     role: "Retail Assistant",
@@ -63,7 +76,7 @@ const Experience = () => (
   <Section
     id="experience"
     eyebrow="Experience"
-    title={<>A track record across <span className="text-gradient-maroon">tech & service</span>.</>}
+    title={<>A track record across <span className="text-gradient-maroon">technology, marketing & service</span>.</>}
     className="bg-gradient-soft"
   >
     <div className="relative">
