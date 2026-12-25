@@ -1,4 +1,4 @@
-import { Briefcase, Code, Headphones, Wrench, ShoppingBag, Megaphone } from "lucide-react";
+import { Briefcase, Code, Headphones, Wrench, ShoppingBag, Megaphone, Instagram } from "lucide-react";
 import Section from "./Section";
 
 const items = [
@@ -7,6 +7,7 @@ const items = [
     role: "Freelance Digital Ads Specialist",
     company: "Independent · Freelance",
     period: "1 year experience",
+    platforms: true,
     points: [
       "Plan and manage paid campaigns to introduce products, services, and tourism destinations to relevant audiences.",
       "Set campaign objectives, audience segments, locations, age ranges, interests, placements, and budgets across Meta Ads (Facebook & Instagram) and Google Ads.",
@@ -99,6 +100,19 @@ const Experience = () => (
                   </div>
                   <h3 className="mt-2 font-display text-xl font-semibold">{item.role}</h3>
                   <p className="text-sm text-muted-foreground">{item.company}</p>
+                  {item.platforms && (
+                    <div className="mt-4 flex flex-wrap gap-2">
+                      <span className="inline-flex items-center gap-2 rounded-xl border border-border bg-secondary/60 px-3 py-2 text-xs font-semibold">
+                        <span className="text-lg leading-none font-bold text-blue-600">∞</span> Meta Ads
+                      </span>
+                      <span className="inline-flex items-center gap-2 rounded-xl border border-border bg-secondary/60 px-3 py-2 text-xs font-semibold">
+                        <Instagram className="h-4 w-4 text-pink-500" /> Instagram Ads
+                      </span>
+                      <span className="inline-flex items-center gap-2 rounded-xl border border-border bg-secondary/60 px-3 py-2 text-xs font-semibold">
+                        <span className="text-base leading-none font-extrabold bg-gradient-to-r from-blue-500 via-red-500 to-yellow-500 bg-clip-text text-transparent">G</span> Google Ads
+                      </span>
+                    </div>
+                  )}
                   <ul className="mt-4 space-y-1.5 text-sm text-foreground/80">
                     {item.points.map((p) => (
                       <li key={p} className="flex gap-2">
