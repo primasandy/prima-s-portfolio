@@ -1,7 +1,14 @@
-import { ArrowUpRight, ShoppingBag, Layers, Smartphone, Bike, MapPin, Server } from "lucide-react";
+import { ArrowUpRight, ShoppingBag, Layers, Smartphone, Bike, MapPin, Server, Megaphone } from "lucide-react";
 import Section from "./Section";
 
 const projects = [
+  {
+    icon: Megaphone,
+    tag: "Digital Marketing · Paid Ads",
+    title: "Digital Advertising Campaigns",
+    desc: "Campaign planning and management across Meta Ads, Instagram Ads and Google Ads — from audience research and creative preparation to budget control, optimisation and performance reporting.",
+    stack: ["Meta Ads", "Instagram Ads", "Google Ads", "Audience Targeting"],
+  },
   {
     icon: ShoppingBag,
     tag: "Retail · Web",
