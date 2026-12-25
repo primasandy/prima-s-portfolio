@@ -3,6 +3,14 @@ import Section from "./Section";
 
 const projects = [
   {
+    icon: MapPin,
+    tag: "Hospitality · Website",
+    title: "Glamping Balebungah Website",
+    desc: "Official website for Glamping Balebungah in Samigaluh, Kulon Progo. Built to present the destination, accommodation options, facilities and gallery, with booking and contact paths that help visitors plan their stay.",
+    stack: ["Website Development", "Responsive Design", "Booking Experience", "SEO"],
+    href: "https://glampingbalebungah.com/",
+  },
+  {
     icon: Megaphone,
     tag: "Digital Marketing · Paid Ads",
     title: "Digital Advertising Campaigns",
