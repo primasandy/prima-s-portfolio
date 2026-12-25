@@ -1,4 +1,4 @@
-import { Briefcase, Palette, Code2, Cpu, LineChart } from "lucide-react";
+import { Briefcase, Palette, Code2, Cpu, Megaphone } from "lucide-react";
 import Section from "./Section";
 
 type Tool = { name: string; src: string; fallback?: string; level: number };
@@ -54,13 +54,12 @@ const categories: Category[] = [
     ],
   },
   {
-    title: "Trading & Data Analysis",
-    icon: LineChart,
+    title: "Advertisement Tools",
+    icon: Megaphone,
     tools: [
-      { name: "MetaTrader 5", src: fav("metatrader5.com"), level: 78 },
-      { name: "TradingView", src: "https://cdn.simpleicons.org/tradingview/2962FF", fallback: fav("tradingview.com"), level: 82 },
-      { name: "Python", src: i8("python"), level: 80 },
-      { name: "Jupyter", src: "https://img.icons8.com/fluency/96/jupyter.png", fallback: fav("jupyter.org"), level: 75 },
+      { name: "Meta Ads", src: fav("facebook.com"), level: 85 },
+      { name: "Instagram Ads", src: fav("instagram.com"), level: 85 },
+      { name: "Google Ads", src: fav("ads.google.com"), level: 80 },
     ],
   },
 ];
